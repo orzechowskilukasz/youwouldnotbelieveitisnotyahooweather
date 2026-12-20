@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Ava rakendus Pogoda</string>
+    <string name="widget_clock">Pogoda kellaga</string>
+    <string name="cond_sunny">Päikesepaisteline</string>
+    <string name="cond_clear">Selge</string>
+    <string name="cond_mostly_sunny">Enamasti päikesepaisteline</string>
+    <string name="cond_mostly_clear">Enamasti selge</string>
+    <string name="cond_partly_cloudy">Kohati pilves</string>
+    <string name="cond_cloudy">Pilvine</string>
+    <string name="cond_fog">Udu</string>
+    <string name="cond_rime">Jäätuv udu</string>
+    <string name="cond_light_drizzle">Nõrk uduvihm</string>
+    <string name="cond_drizzle">Uduvihm</string>
+    <string name="cond_dense_drizzle">Tihe uduvihm</string>
+    <string name="cond_freezing_drizzle">Jäine uduvihm</string>
+    <string name="cond_light_rain">Nõrk vihm</string>
+    <string name="cond_rain">Vihm</string>
+    <string name="cond_heavy_rain">Tugev vihm</string>
+    <string name="cond_freezing_rain">Jäine vihm</string>
+    <string name="cond_light_snow">Nõrk lumesadu</string>
+    <string name="cond_snow">Lumi</string>
+    <string name="cond_heavy_snow">Tugev lumesadu</string>
+    <string name="cond_snow_grains">Lumeterad</string>
+    <string name="cond_light_showers">Hajutatud paduvihm</string>
+    <string name="cond_showers">Paduvihm</string>
+    <string name="cond_violent_showers">Tugevad hoovihmad</string>
+    <string name="cond_light_snow_showers">Hajutatud lumesadu</string>
+    <string name="cond_snow_showers">Lumesadu</string>
+    <string name="cond_thunder">Äikesetormid</string>
+    <string name="cond_thunder_hail">Äike rahega</string>
+</resources>

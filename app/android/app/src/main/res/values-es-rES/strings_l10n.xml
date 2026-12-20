@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="cond_mostly_sunny">Principalmente soleado</string>
+    <string name="cond_mostly_clear">Principalmente despejado</string>
+    <string name="cond_partly_cloudy">Parcialmente nuboso</string>
+    <string name="cond_heavy_snow">Fuerte nevada</string>
+    <string name="cond_light_showers">Llovizna dispersa</string>
+    <string name="cond_showers">Llovizna</string>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Open de app Pogoda</string>
+    <string name="widget_clock">Pogoda met klok</string>
+    <string name="cond_sunny">Zonnig</string>
+    <string name="cond_clear">Helder</string>
+    <string name="cond_mostly_sunny">Overwegend zonnig</string>
+    <string name="cond_mostly_clear">Overwegend helder</string>
+    <string name="cond_partly_cloudy">Deels bewolkt</string>
+    <string name="cond_cloudy">Bewolkt</string>
+    <string name="cond_fog">Mist</string>
+    <string name="cond_rime">Aanvriezende mist</string>
+    <string name="cond_light_drizzle">Lichte motregen</string>
+    <string name="cond_drizzle">Motregen</string>
+    <string name="cond_dense_drizzle">Dichte motregen</string>
+    <string name="cond_freezing_drizzle">Lichte ijzel</string>
+    <string name="cond_light_rain">Lichte regen</string>
+    <string name="cond_rain">Regen</string>
+    <string name="cond_heavy_rain">Zware regen</string>
+    <string name="cond_freezing_rain">Regen met ijzel</string>
+    <string name="cond_light_snow">Lichte sneeuw</string>
+    <string name="cond_snow">Sneeuw</string>
+    <string name="cond_heavy_snow">Zware sneeuwval</string>
+    <string name="cond_snow_grains">Motsneeuw</string>
+    <string name="cond_light_showers">Kans op buien</string>
+    <string name="cond_showers">Buien</string>
+    <string name="cond_violent_showers">Hevige buien</string>
+    <string name="cond_light_snow_showers">Kans op sneeuwbuien</string>
+    <string name="cond_snow_showers">Sneeuwbuien</string>
+    <string name="cond_thunder">Onweer</string>
+    <string name="cond_thunder_hail">Onweer met hagel</string>
+</resources>

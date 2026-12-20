@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Öffnen Sie die App Pogoda</string>
+    <string name="widget_clock">Pogoda mit Uhr</string>
+    <string name="cond_sunny">Sonnig</string>
+    <string name="cond_clear">Heiter</string>
+    <string name="cond_mostly_sunny">Überwiegend sonnig</string>
+    <string name="cond_mostly_clear">Überwiegend heiter</string>
+    <string name="cond_partly_cloudy">Teilweise bewölkt</string>
+    <string name="cond_cloudy">Bewölkt</string>
+    <string name="cond_fog">Nebel</string>
+    <string name="cond_rime">Gefrierender Nebel</string>
+    <string name="cond_light_drizzle">Leichter Nieselregen</string>
+    <string name="cond_drizzle">Sprühregen</string>
+    <string name="cond_dense_drizzle">Starker Nieselregen</string>
+    <string name="cond_freezing_drizzle">Gefrierender Nieselregen</string>
+    <string name="cond_light_rain">Leichter Regen</string>
+    <string name="cond_rain">Regen</string>
+    <string name="cond_heavy_rain">Schwerer Regen</string>
+    <string name="cond_freezing_rain">Eisregen</string>
+    <string name="cond_light_snow">Leichter Schneefall</string>
+    <string name="cond_snow">Schnee</string>
+    <string name="cond_heavy_snow">Starker Schneefall</string>
+    <string name="cond_snow_grains">Schneegriesel</string>
+    <string name="cond_light_showers">Vereinzelte Schauer</string>
+    <string name="cond_showers">Schauer</string>
+    <string name="cond_violent_showers">Heftige Schauer</string>
+    <string name="cond_light_snow_showers">Vereinzelte Schneeschauer</string>
+    <string name="cond_snow_showers">Schneeschauer</string>
+    <string name="cond_thunder">Gewitter</string>
+    <string name="cond_thunder_hail">Gewitter mit Hagel</string>
+</resources>

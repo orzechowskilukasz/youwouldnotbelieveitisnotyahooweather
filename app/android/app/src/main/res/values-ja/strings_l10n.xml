@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Pogoda アプリを開いてください</string>
+    <string name="widget_clock">Pogoda（時計付き）</string>
+    <string name="cond_sunny">快晴</string>
+    <string name="cond_clear">晴天</string>
+    <string name="cond_mostly_sunny">ほぼ快晴</string>
+    <string name="cond_mostly_clear">ほぼ晴れ</string>
+    <string name="cond_partly_cloudy">曇り時々晴れ</string>
+    <string name="cond_cloudy">曇り</string>
+    <string name="cond_fog">霧</string>
+    <string name="cond_rime">着氷性の霧</string>
+    <string name="cond_light_drizzle">弱い霧雨</string>
+    <string name="cond_drizzle">霧雨</string>
+    <string name="cond_dense_drizzle">強い霧雨</string>
+    <string name="cond_freezing_drizzle">着氷性の霧雨</string>
+    <string name="cond_light_rain">弱い雨</string>
+    <string name="cond_rain">雨</string>
+    <string name="cond_heavy_rain">大雨</string>
+    <string name="cond_freezing_rain">凍雨</string>
+    <string name="cond_light_snow">弱い雪</string>
+    <string name="cond_snow">雪</string>
+    <string name="cond_heavy_snow">大雪</string>
+    <string name="cond_snow_grains">霧雪</string>
+    <string name="cond_light_showers">所によりにわか雨</string>
+    <string name="cond_showers">にわか雨</string>
+    <string name="cond_violent_showers">激しいにわか雨</string>
+    <string name="cond_light_snow_showers">所によりにわか雪</string>
+    <string name="cond_snow_showers">にわか雪</string>
+    <string name="cond_thunder">雷雨</string>
+    <string name="cond_thunder_hail">雹を伴う雷雨</string>
+</resources>

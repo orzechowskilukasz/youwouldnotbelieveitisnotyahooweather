@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Öppna appen Pogoda</string>
+    <string name="widget_clock">Pogoda med klocka</string>
+    <string name="cond_sunny">Soligt</string>
+    <string name="cond_clear">Klart</string>
+    <string name="cond_mostly_sunny">Övervägande sol</string>
+    <string name="cond_mostly_clear">Övervägande klart</string>
+    <string name="cond_partly_cloudy">Delvis molnigt</string>
+    <string name="cond_cloudy">Molnigt</string>
+    <string name="cond_fog">Dimma</string>
+    <string name="cond_rime">Underkyld dimma</string>
+    <string name="cond_light_drizzle">Lätt duggregn</string>
+    <string name="cond_drizzle">Duggregn</string>
+    <string name="cond_dense_drizzle">Tätt duggregn</string>
+    <string name="cond_freezing_drizzle">Underkylt duggregn</string>
+    <string name="cond_light_rain">Lätt regn</string>
+    <string name="cond_rain">Regn</string>
+    <string name="cond_heavy_rain">Kraftigt regn</string>
+    <string name="cond_freezing_rain">Underkylt regn</string>
+    <string name="cond_light_snow">Lätt snöfall</string>
+    <string name="cond_snow">Snö</string>
+    <string name="cond_heavy_snow">Kraftigt snöfall</string>
+    <string name="cond_snow_grains">Kornsnö</string>
+    <string name="cond_light_showers">Spridda skurar</string>
+    <string name="cond_showers">Skurar</string>
+    <string name="cond_violent_showers">Kraftiga skurar</string>
+    <string name="cond_light_snow_showers">Spridda snöbyar</string>
+    <string name="cond_snow_showers">Snöbyar</string>
+    <string name="cond_thunder">Åskoväder</string>
+    <string name="cond_thunder_hail">Åska med hagel</string>
+</resources>

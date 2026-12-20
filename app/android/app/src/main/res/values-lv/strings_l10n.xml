@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Atveriet lietotni Pogoda</string>
+    <string name="widget_clock">Pogoda ar pulksteni</string>
+    <string name="cond_sunny">Saulains</string>
+    <string name="cond_clear">Skaidrs</string>
+    <string name="cond_mostly_sunny">Pārsvarā saulains</string>
+    <string name="cond_mostly_clear">Pārsvarā skaidrs</string>
+    <string name="cond_partly_cloudy">Daļēji mākoņains</string>
+    <string name="cond_cloudy">Mākoņains</string>
+    <string name="cond_fog">Migla</string>
+    <string name="cond_rime">Sasalstoša migla</string>
+    <string name="cond_light_drizzle">Vājš smidzinājums</string>
+    <string name="cond_drizzle">Smalks lietus</string>
+    <string name="cond_dense_drizzle">Biezs smidzinājums</string>
+    <string name="cond_freezing_drizzle">Sasalstošs smalks lietus</string>
+    <string name="cond_light_rain">Vājš lietus</string>
+    <string name="cond_rain">Lietus</string>
+    <string name="cond_heavy_rain">Stiprs lietus</string>
+    <string name="cond_freezing_rain">Sasalstošs lietus</string>
+    <string name="cond_light_snow">Vājš sniegs</string>
+    <string name="cond_snow">Sniegs</string>
+    <string name="cond_heavy_snow">Stiprs sniegs</string>
+    <string name="cond_snow_grains">Sniega graudi</string>
+    <string name="cond_light_showers">Vietām īslaicīgi līs</string>
+    <string name="cond_showers">Īslaicīgi nokrišņi</string>
+    <string name="cond_violent_showers">Spēcīgas lietusgāzes</string>
+    <string name="cond_light_snow_showers">Vietām īslaicīgi snigs</string>
+    <string name="cond_snow_showers">Īslaicīga snigšana</string>
+    <string name="cond_thunder">Pērkona negaisi</string>
+    <string name="cond_thunder_hail">Pērkona negaiss ar krusu</string>
+</resources>

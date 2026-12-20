@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Atidarykite programą Pogoda</string>
+    <string name="widget_clock">Pogoda su laikrodžiu</string>
+    <string name="cond_sunny">Saulėta</string>
+    <string name="cond_clear">Giedra</string>
+    <string name="cond_mostly_sunny">Daugiausiai saulėta</string>
+    <string name="cond_mostly_clear">Daugiausiai giedra</string>
+    <string name="cond_partly_cloudy">Mažai debesuota</string>
+    <string name="cond_cloudy">Debesuota</string>
+    <string name="cond_fog">Rūkas</string>
+    <string name="cond_rime">Šąlantis rūkas</string>
+    <string name="cond_light_drizzle">Silpna dulksna</string>
+    <string name="cond_drizzle">Dulksna</string>
+    <string name="cond_dense_drizzle">Tiršta dulksna</string>
+    <string name="cond_freezing_drizzle">Dulksna, lijundra</string>
+    <string name="cond_light_rain">Silpnas lietus</string>
+    <string name="cond_rain">Lietus</string>
+    <string name="cond_heavy_rain">Stiprus lietus</string>
+    <string name="cond_freezing_rain">Lietus, lijundra</string>
+    <string name="cond_light_snow">Silpnas sniegas</string>
+    <string name="cond_snow">Snygis</string>
+    <string name="cond_heavy_snow">Stiprus snygis</string>
+    <string name="cond_snow_grains">Sniego kruopos</string>
+    <string name="cond_light_showers">Daug kur lietūs</string>
+    <string name="cond_showers">Trumpi lietūs</string>
+    <string name="cond_violent_showers">Smarkūs liūtys</string>
+    <string name="cond_light_snow_showers">Daug kur trumpi snygiai</string>
+    <string name="cond_snow_showers">Trumpi snygiai</string>
+    <string name="cond_thunder">Perkūnija</string>
+    <string name="cond_thunder_hail">Perkūnija su kruša</string>
+</resources>

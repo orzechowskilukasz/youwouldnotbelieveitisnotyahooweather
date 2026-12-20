@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Pogoda ایپ کھولیں</string>
+    <string name="widget_clock">گھڑی کے ساتھ Pogoda</string>
+    <string name="cond_sunny">دھوپ والا</string>
+    <string name="cond_clear">صاف</string>
+    <string name="cond_mostly_sunny">بہت زیادہ دھوپ والا</string>
+    <string name="cond_mostly_clear">زیادہ تر صاف</string>
+    <string name="cond_partly_cloudy">جزوی طور پر ابر آلود</string>
+    <string name="cond_cloudy">ابر آلود</string>
+    <string name="cond_fog">دھند</string>
+    <string name="cond_rime">جمنے والی دھند</string>
+    <string name="cond_light_drizzle">ہلکی بوندا باندی</string>
+    <string name="cond_drizzle">پھوار</string>
+    <string name="cond_dense_drizzle">گھنی بوندا باندی</string>
+    <string name="cond_freezing_drizzle">جمتی ہوئی پھوار</string>
+    <string name="cond_light_rain">ہلکی بارش</string>
+    <string name="cond_rain">بارش</string>
+    <string name="cond_heavy_rain">تیز بارش</string>
+    <string name="cond_freezing_rain">جمتی ہوئی بارش</string>
+    <string name="cond_light_snow">ہلکی برف باری</string>
+    <string name="cond_snow">برف</string>
+    <string name="cond_heavy_snow">شدید برفباری</string>
+    <string name="cond_snow_grains">برف کے دانے</string>
+    <string name="cond_light_showers">بکھری ہوئی پھوار</string>
+    <string name="cond_showers">بوچھاڑیں</string>
+    <string name="cond_violent_showers">شدید بوچھاڑیں</string>
+    <string name="cond_light_snow_showers">بکھری ہوئی برفانی پھوار</string>
+    <string name="cond_snow_showers">برفانی پھوار</string>
+    <string name="cond_thunder">گرج چمک کے ساتھ طوفان</string>
+    <string name="cond_thunder_hail">اولوں کے ساتھ گرج چمک</string>
+</resources>

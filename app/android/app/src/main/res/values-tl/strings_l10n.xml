@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Buksan ang Pogoda app</string>
+    <string name="widget_clock">Pogoda na may orasan</string>
+    <string name="cond_sunny">Maaraw</string>
+    <string name="cond_clear">Maaliwalas</string>
+    <string name="cond_mostly_sunny">Kalakhang Maaraw</string>
+    <string name="cond_mostly_clear">Kalakhang Maaliwalas</string>
+    <string name="cond_partly_cloudy">Bahagyang Maulap</string>
+    <string name="cond_cloudy">Maulap</string>
+    <string name="cond_fog">Hamog</string>
+    <string name="cond_rime">Nagyeyelong hamog</string>
+    <string name="cond_light_drizzle">Mahinang ambon</string>
+    <string name="cond_drizzle">Ambon</string>
+    <string name="cond_dense_drizzle">Makapal na ambon</string>
+    <string name="cond_freezing_drizzle">Malamig na ambon</string>
+    <string name="cond_light_rain">Mahinang ulan</string>
+    <string name="cond_rain">Ulan</string>
+    <string name="cond_heavy_rain">Malakas na buhos ng ulan</string>
+    <string name="cond_freezing_rain">Malamig na ulan</string>
+    <string name="cond_light_snow">Mahinang niyebe</string>
+    <string name="cond_snow">Niyebe</string>
+    <string name="cond_heavy_snow">Malakas na pagulan ng niyebe</string>
+    <string name="cond_snow_grains">Butil ng niyebe</string>
+    <string name="cond_light_showers">Kalat na ulan</string>
+    <string name="cond_showers">Mga Ambon</string>
+    <string name="cond_violent_showers">Malalakas na buhos ng ulan</string>
+    <string name="cond_light_snow_showers">Kalat na pagulan ng niyebe</string>
+    <string name="cond_snow_showers">Pagulan ng niyebe</string>
+    <string name="cond_thunder">Ulang may kasamang Kulog at Kidlat</string>
+    <string name="cond_thunder_hail">Bagyo na may yelo</string>
+</resources>

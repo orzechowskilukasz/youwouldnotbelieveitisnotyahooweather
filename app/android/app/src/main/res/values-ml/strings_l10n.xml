@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Pogoda ആപ്പ് തുറക്കുക</string>
+    <string name="widget_clock">ക്ലോക്കോടുകൂടിയ Pogoda</string>
+    <string name="cond_sunny">പ്രസന്നം</string>
+    <string name="cond_clear">തെളിഞ്ഞ</string>
+    <string name="cond_mostly_sunny">ഏറെയും പ്രസന്നം</string>
+    <string name="cond_mostly_clear">ഏറെയും തെളിഞ്ഞ</string>
+    <string name="cond_partly_cloudy">ഭാഗികമായി മേഘാവൃതം</string>
+    <string name="cond_cloudy">മേഘാവൃതം</string>
+    <string name="cond_fog">മൂടല്‍മഞ്ഞ്</string>
+    <string name="cond_rime">തണുത്തുറയുന്ന മൂടൽമഞ്ഞ്</string>
+    <string name="cond_light_drizzle">നേരിയ ചാറ്റൽമഴ</string>
+    <string name="cond_drizzle">ചാറ്റല്‍ മഴ</string>
+    <string name="cond_dense_drizzle">കനത്ത ചാറ്റൽമഴ</string>
+    <string name="cond_freezing_drizzle">മരംകോച്ചുന്ന ചാറ്റല്‍ മഴ</string>
+    <string name="cond_light_rain">നേരിയ മഴ</string>
+    <string name="cond_rain">മഴ</string>
+    <string name="cond_heavy_rain">കനത്ത മഴ</string>
+    <string name="cond_freezing_rain">മരംകോച്ചുന്ന മഴ</string>
+    <string name="cond_light_snow">നേരിയ മഞ്ഞുവീഴ്ച</string>
+    <string name="cond_snow">മഞ്ഞ്</string>
+    <string name="cond_heavy_snow">കനത്ത മഞ്ഞ്</string>
+    <string name="cond_snow_grains">മഞ്ഞുതരികൾ</string>
+    <string name="cond_light_showers">അങ്ങിങ്ങ് മഴ</string>
+    <string name="cond_showers">ചാറ്റല്‍</string>
+    <string name="cond_violent_showers">ശക്തമായ മഴ</string>
+    <string name="cond_light_snow_showers">അങ്ങിങ്ങ് മഞ്ഞു മഴ</string>
+    <string name="cond_snow_showers">മഞ്ഞു മഴ</string>
+    <string name="cond_thunder">ഇടിമിന്നലോടു കൂടിയ കൊടുങ്കാറ്റ്</string>
+    <string name="cond_thunder_hail">ആലിപ്പഴത്തോടുകൂടിയ ഇടിമിന്നൽ</string>
+</resources>

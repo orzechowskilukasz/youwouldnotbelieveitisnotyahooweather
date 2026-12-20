@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Pogoda ॲप उघडा</string>
+    <string name="widget_clock">घड्याळासह Pogoda</string>
+    <string name="cond_sunny">सूर्यप्रकाशित</string>
+    <string name="cond_clear">निरभ्र</string>
+    <string name="cond_mostly_sunny">बहुतांशी सूर्यप्रकाशित</string>
+    <string name="cond_mostly_clear">बहुतांशी निरभ्र</string>
+    <string name="cond_partly_cloudy">अंशतः ढगाळ</string>
+    <string name="cond_cloudy">ढगाळ</string>
+    <string name="cond_fog">धुके</string>
+    <string name="cond_rime">गोठवणारे धुके</string>
+    <string name="cond_light_drizzle">हलकी रिमझिम</string>
+    <string name="cond_drizzle">रिमझिम</string>
+    <string name="cond_dense_drizzle">दाट रिमझिम</string>
+    <string name="cond_freezing_drizzle">गोठविणारा पाउस</string>
+    <string name="cond_light_rain">हलका पाऊस</string>
+    <string name="cond_rain">पाउस</string>
+    <string name="cond_heavy_rain">जोरदार पाऊस</string>
+    <string name="cond_freezing_rain">अतिशय थंड पाऊस</string>
+    <string name="cond_light_snow">हलकी हिमवृष्टी</string>
+    <string name="cond_snow">बर्फ</string>
+    <string name="cond_heavy_snow">जोरदार हिमवृष्टी</string>
+    <string name="cond_snow_grains">हिमकण</string>
+    <string name="cond_light_showers">तुरळक पावसाच्या सरी</string>
+    <string name="cond_showers">पावसाच्या सरी</string>
+    <string name="cond_violent_showers">जोरदार सरी</string>
+    <string name="cond_light_snow_showers">तुरळक हिमवर्षाव</string>
+    <string name="cond_snow_showers">हिमवर्षाव</string>
+    <string name="cond_thunder">गडगडाटी वादळे</string>
+    <string name="cond_thunder_hail">गारांसह वादळ</string>
+</resources>

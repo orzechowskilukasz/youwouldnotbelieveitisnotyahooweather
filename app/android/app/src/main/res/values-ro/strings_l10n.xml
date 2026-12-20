@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Deschideți aplicația Pogoda</string>
+    <string name="widget_clock">Pogoda cu ceas</string>
+    <string name="cond_sunny">Însorit</string>
+    <string name="cond_clear">Senin</string>
+    <string name="cond_mostly_sunny">Predominant însorit</string>
+    <string name="cond_mostly_clear">Predominant senin</string>
+    <string name="cond_partly_cloudy">Parțial noros</string>
+    <string name="cond_cloudy">Înnorat</string>
+    <string name="cond_fog">Ceață</string>
+    <string name="cond_rime">Ceață care depune chiciură</string>
+    <string name="cond_light_drizzle">Burniță slabă</string>
+    <string name="cond_drizzle">Burniță</string>
+    <string name="cond_dense_drizzle">Burniță densă</string>
+    <string name="cond_freezing_drizzle">Burniță și chiciură</string>
+    <string name="cond_light_rain">Ploaie slabă</string>
+    <string name="cond_rain">Ploaie</string>
+    <string name="cond_heavy_rain">Ploi abundente</string>
+    <string name="cond_freezing_rain">Ploaie înghețată</string>
+    <string name="cond_light_snow">Ninsoare slabă</string>
+    <string name="cond_snow">Ninsoare</string>
+    <string name="cond_heavy_snow">Ninsori abundente</string>
+    <string name="cond_snow_grains">Grăunțe de zăpadă</string>
+    <string name="cond_light_showers">Averse răzlețe</string>
+    <string name="cond_showers">Averse</string>
+    <string name="cond_violent_showers">Averse violente</string>
+    <string name="cond_light_snow_showers">Averse de ninsoare răzlețe</string>
+    <string name="cond_snow_showers">Averse de zăpadă</string>
+    <string name="cond_thunder">Furtuni cu descărcări electrice</string>
+    <string name="cond_thunder_hail">Furtună cu grindină</string>
+</resources>

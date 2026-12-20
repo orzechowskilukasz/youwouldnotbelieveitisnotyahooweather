@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Pogoda 앱을 여세요</string>
+    <string name="widget_clock">Pogoda 시계</string>
+    <string name="cond_sunny">화창함</string>
+    <string name="cond_clear">맑음</string>
+    <string name="cond_mostly_sunny">대체로 화창함</string>
+    <string name="cond_mostly_clear">대체로 맑음</string>
+    <string name="cond_partly_cloudy">부분적으로 흐림</string>
+    <string name="cond_cloudy">흐림</string>
+    <string name="cond_fog">안개</string>
+    <string name="cond_rime">어는 안개</string>
+    <string name="cond_light_drizzle">약한 이슬비</string>
+    <string name="cond_drizzle">이슬비</string>
+    <string name="cond_dense_drizzle">짙은 이슬비</string>
+    <string name="cond_freezing_drizzle">얼어붙을 듯한 이슬비</string>
+    <string name="cond_light_rain">약한 비</string>
+    <string name="cond_rain">비</string>
+    <string name="cond_heavy_rain">폭우</string>
+    <string name="cond_freezing_rain">얼어붙을 듯한 비</string>
+    <string name="cond_light_snow">약한 눈</string>
+    <string name="cond_snow">눈</string>
+    <string name="cond_heavy_snow">폭설</string>
+    <string name="cond_snow_grains">쌀알눈</string>
+    <string name="cond_light_showers">산발적 소나기</string>
+    <string name="cond_showers">소나기</string>
+    <string name="cond_violent_showers">강한 소나기</string>
+    <string name="cond_light_snow_showers">산발적 눈</string>
+    <string name="cond_snow_showers">간헐적으로 내리는 눈</string>
+    <string name="cond_thunder">뇌우</string>
+    <string name="cond_thunder_hail">우박을 동반한 뇌우</string>
+</resources>

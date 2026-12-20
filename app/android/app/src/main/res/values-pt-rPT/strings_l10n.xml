@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="cond_drizzle">Chuviscos</string>
+    <string name="cond_freezing_drizzle">Chuviscos gelados</string>
+    <string name="cond_freezing_rain">Chuva gelada</string>
+    <string name="cond_light_showers">Aguaceiros dispersos</string>
+    <string name="cond_showers">Aguaceiros</string>
+    <string name="cond_light_snow_showers">Aguaceiros de neve dispersos</string>
+    <string name="cond_snow_showers">Aguaceiros de neve</string>
+</resources>

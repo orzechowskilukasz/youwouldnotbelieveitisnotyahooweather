@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_frame"
+    android:clipToOutline="true"
+    android:theme="@android:style/Theme.DeviceDefault">
+    <ImageView android:id="@+id/widget_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:scaleType="centerCrop" android:importantForAccessibility="no"/>
+    <ImageView android:id="@+id/widget_shade" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:src="@drawable/widget_shade" android:scaleType="fitXY" android:importantForAccessibility="no"/>
+    <TextView android:id="@+id/widget_empty" style="@style/WidgetText" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:layout_gravity="center" android:text="@string/widget_empty"
+        android:textSize="13sp" android:singleLine="false" android:gravity="center" android:visibility="gone"/>
+    <ImageView android:id="@+id/widget_refresh" android:layout_width="40dp" android:layout_height="40dp"
+        android:layout_gravity="top|end" android:padding="10dp" android:src="@drawable/ic_widget_refresh"
+        android:contentDescription="Odśwież"/>
+    <RelativeLayout android:id="@+id/widget_content" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:paddingStart="12dp" android:paddingEnd="12dp" android:paddingBottom="6dp">
+        <TextView android:id="@+id/widget_temperature" android:text="3°" style="@style/WidgetText.Temp" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:layout_alignParentEnd="true" android:layout_alignParentBottom="true"
+            android:textSize="46sp"/>
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical"
+            android:layout_alignParentStart="true" android:layout_alignParentBottom="true" android:layout_toStartOf="@id/widget_temperature">
+            <TextView android:id="@+id/widget_location" android:text="Kraków" style="@style/WidgetText" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:textSize="22sp"/>
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical">
+                <ImageView android:id="@+id/widget_icon" android:src="@drawable/wi_cloudy" android:layout_width="22dp" android:layout_height="22dp"
+                    android:importantForAccessibility="no"/>
+                <TextView android:id="@+id/widget_description" android:text="Pochmurno" style="@style/WidgetText" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:layout_marginStart="6dp" android:textSize="14sp"/>
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</FrameLayout>

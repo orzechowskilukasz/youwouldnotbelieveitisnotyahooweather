@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Pogoda యాప్‌ను తెరవండి</string>
+    <string name="widget_clock">గడియారంతో Pogoda</string>
+    <string name="cond_sunny">ఎండగల</string>
+    <string name="cond_clear">ప్రశాంతమైన</string>
+    <string name="cond_mostly_sunny">చాలామటుకు ఎండగల</string>
+    <string name="cond_mostly_clear">చాలామటుకు ప్రశాంతమైన</string>
+    <string name="cond_partly_cloudy">పాక్షికంగా మేఘావృతం</string>
+    <string name="cond_cloudy">మేఘావృతమైన</string>
+    <string name="cond_fog">పొగమంచు</string>
+    <string name="cond_rime">గడ్డకట్టే పొగమంచు</string>
+    <string name="cond_light_drizzle">తేలికపాటి జల్లులు</string>
+    <string name="cond_drizzle">చినుకుల జల్లు</string>
+    <string name="cond_dense_drizzle">దట్టమైన జల్లులు</string>
+    <string name="cond_freezing_drizzle">చల్లటి చినుకుల జల్లు</string>
+    <string name="cond_light_rain">తేలికపాటి వర్షం</string>
+    <string name="cond_rain">వర్షం</string>
+    <string name="cond_heavy_rain">భారీవర్షం</string>
+    <string name="cond_freezing_rain">చల్లని వర్షం</string>
+    <string name="cond_light_snow">తేలికపాటి మంచు</string>
+    <string name="cond_snow">మంచు</string>
+    <string name="cond_heavy_snow">భారీ మంచు</string>
+    <string name="cond_snow_grains">మంచు రేణువులు</string>
+    <string name="cond_light_showers">వెదజల్లబడ్డ జల్లులు</string>
+    <string name="cond_showers">జల్లులు</string>
+    <string name="cond_violent_showers">భారీ జల్లులు</string>
+    <string name="cond_light_snow_showers">వెదజల్లబడ్డ మంచు జల్లులు</string>
+    <string name="cond_snow_showers">మంచు జల్లులు</string>
+    <string name="cond_thunder">ఉరుముల తుఫానలు</string>
+    <string name="cond_thunder_hail">వడగళ్లతో కూడిన ఉరుములతో వర్షం</string>
+</resources>

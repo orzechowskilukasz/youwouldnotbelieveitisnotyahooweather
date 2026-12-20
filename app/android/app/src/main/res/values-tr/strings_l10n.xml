@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Pogoda uygulamasını açın</string>
+    <string name="widget_clock">Saatli Pogoda</string>
+    <string name="cond_sunny">Güneşli</string>
+    <string name="cond_clear">Açık</string>
+    <string name="cond_mostly_sunny">Çoğunlukla Güneşli</string>
+    <string name="cond_mostly_clear">Çoğunlukla Açık</string>
+    <string name="cond_partly_cloudy">Parçalı Bulutlu</string>
+    <string name="cond_cloudy">Bulutlu</string>
+    <string name="cond_fog">Sis</string>
+    <string name="cond_rime">Donan sis</string>
+    <string name="cond_light_drizzle">Hafif çisenti</string>
+    <string name="cond_drizzle">Çiselti</string>
+    <string name="cond_dense_drizzle">Yoğun çisenti</string>
+    <string name="cond_freezing_drizzle">Donan Çiselti</string>
+    <string name="cond_light_rain">Hafif yağmur</string>
+    <string name="cond_rain">Yağmur</string>
+    <string name="cond_heavy_rain">Şiddetli Yağmur</string>
+    <string name="cond_freezing_rain">Donan Yağmur</string>
+    <string name="cond_light_snow">Hafif kar</string>
+    <string name="cond_snow">Kar</string>
+    <string name="cond_heavy_snow">Şiddetli Kar</string>
+    <string name="cond_snow_grains">Kar taneleri</string>
+    <string name="cond_light_showers">Aralıklarla Sağanak Yağışlar</string>
+    <string name="cond_showers">Sağanak</string>
+    <string name="cond_violent_showers">Şiddetli sağanak</string>
+    <string name="cond_light_snow_showers">Aralıklarla Kar Sağanakları</string>
+    <string name="cond_snow_showers">Kar Sağanakları</string>
+    <string name="cond_thunder">Gök Gürültülü Fırtınalar</string>
+    <string name="cond_thunder_hail">Dolulu gök gürültülü fırtına</string>
+</resources>

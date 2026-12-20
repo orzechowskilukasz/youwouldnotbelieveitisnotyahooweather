@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">افتح تطبيق Pogoda</string>
+    <string name="widget_clock">Pogoda مع ساعة</string>
+    <string name="cond_sunny">مشمس</string>
+    <string name="cond_clear">صافٍ</string>
+    <string name="cond_mostly_sunny">مشمس غالبًا</string>
+    <string name="cond_mostly_clear">صافٍ غالبًا</string>
+    <string name="cond_partly_cloudy">غائم جزئيًا</string>
+    <string name="cond_cloudy">غائم</string>
+    <string name="cond_fog">ضباب</string>
+    <string name="cond_rime">ضباب متجمد</string>
+    <string name="cond_light_drizzle">رذاذ خفيف</string>
+    <string name="cond_drizzle">رذاذ</string>
+    <string name="cond_dense_drizzle">رذاذ كثيف</string>
+    <string name="cond_freezing_drizzle">رذاذ متجمد</string>
+    <string name="cond_light_rain">مطر خفيف</string>
+    <string name="cond_rain">مطر</string>
+    <string name="cond_heavy_rain">مطر غزير</string>
+    <string name="cond_freezing_rain">أمطار متجمدة</string>
+    <string name="cond_light_snow">ثلج خفيف</string>
+    <string name="cond_snow">ثلوج</string>
+    <string name="cond_heavy_snow">ثلوج كثيفة</string>
+    <string name="cond_snow_grains">حبيبات ثلجية</string>
+    <string name="cond_light_showers">زخات مطر متفرقة</string>
+    <string name="cond_showers">زخات مطر</string>
+    <string name="cond_violent_showers">زخات غزيرة</string>
+    <string name="cond_light_snow_showers">زخات ثلجية متفرقة</string>
+    <string name="cond_snow_showers">زخات ثلجية</string>
+    <string name="cond_thunder">عواصف رعدية</string>
+    <string name="cond_thunder_hail">عاصفة رعدية مع برد</string>
+</resources>

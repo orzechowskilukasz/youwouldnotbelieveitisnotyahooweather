@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Åpne Pogoda-appen</string>
+    <string name="widget_clock">Pogoda med klokke</string>
+    <string name="cond_sunny">Sol</string>
+    <string name="cond_clear">Skyfritt</string>
+    <string name="cond_mostly_sunny">For det meste sol</string>
+    <string name="cond_mostly_clear">For det meste skyfritt</string>
+    <string name="cond_partly_cloudy">Delvis skyet</string>
+    <string name="cond_cloudy">Skyet</string>
+    <string name="cond_fog">Tåke</string>
+    <string name="cond_rime">Underkjølt tåke</string>
+    <string name="cond_light_drizzle">Lett yr</string>
+    <string name="cond_drizzle">Yr</string>
+    <string name="cond_dense_drizzle">Tett yr</string>
+    <string name="cond_freezing_drizzle">Lett frostregn</string>
+    <string name="cond_light_rain">Lett regn</string>
+    <string name="cond_rain">Regn</string>
+    <string name="cond_heavy_rain">Kraftig regn</string>
+    <string name="cond_freezing_rain">Frostregn</string>
+    <string name="cond_light_snow">Lett snø</string>
+    <string name="cond_snow">Snø</string>
+    <string name="cond_heavy_snow">Kraftig snøvær</string>
+    <string name="cond_snow_grains">Kornsnø</string>
+    <string name="cond_light_showers">Spredte byger</string>
+    <string name="cond_showers">Regnskurer</string>
+    <string name="cond_violent_showers">Kraftige byger</string>
+    <string name="cond_light_snow_showers">Spredte snøbyger</string>
+    <string name="cond_snow_showers">Snøbyger</string>
+    <string name="cond_thunder">Tordenvær</string>
+    <string name="cond_thunder_hail">Tordenvær med hagl</string>
+</resources>

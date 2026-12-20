@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Abre la aplicación Pogoda</string>
+    <string name="widget_clock">Pogoda con reloj</string>
+    <string name="cond_sunny">Soleado</string>
+    <string name="cond_clear">Despejado</string>
+    <string name="cond_mostly_sunny">Mayormente soleado</string>
+    <string name="cond_mostly_clear">Mayormente despejado</string>
+    <string name="cond_partly_cloudy">Parcialmente nublado</string>
+    <string name="cond_cloudy">Nublado</string>
+    <string name="cond_fog">Niebla</string>
+    <string name="cond_rime">Niebla helada</string>
+    <string name="cond_light_drizzle">Llovizna débil</string>
+    <string name="cond_drizzle">Llovizna</string>
+    <string name="cond_dense_drizzle">Llovizna intensa</string>
+    <string name="cond_freezing_drizzle">Llovizna helada</string>
+    <string name="cond_light_rain">Lluvia débil</string>
+    <string name="cond_rain">Lluvia</string>
+    <string name="cond_heavy_rain">Lluvia fuerte</string>
+    <string name="cond_freezing_rain">Lluvia helada</string>
+    <string name="cond_light_snow">Nevada débil</string>
+    <string name="cond_snow">Nieve</string>
+    <string name="cond_heavy_snow">Nevada fuerte</string>
+    <string name="cond_snow_grains">Cinarra</string>
+    <string name="cond_light_showers">Lluvias dispersas</string>
+    <string name="cond_showers">Chubascos</string>
+    <string name="cond_violent_showers">Chubascos violentos</string>
+    <string name="cond_light_snow_showers">Nevadas dispersas</string>
+    <string name="cond_snow_showers">Nevadas</string>
+    <string name="cond_thunder">Tormentas eléctricas</string>
+    <string name="cond_thunder_hail">Tormenta con granizo</string>
+</resources>

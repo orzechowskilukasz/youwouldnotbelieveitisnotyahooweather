@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">請開啟 Pogoda 應用程式</string>
+    <string name="widget_clock">Pogoda 時鐘</string>
+    <string name="cond_clear">晴</string>
+    <string name="cond_mostly_sunny">晴時多雲</string>
+    <string name="cond_mostly_clear">夜間晴時多雲</string>
+    <string name="cond_partly_cloudy">局部多雲</string>
+    <string name="cond_cloudy">陰</string>
+    <string name="cond_fog">霧</string>
+    <string name="cond_rime">凍霧</string>
+    <string name="cond_drizzle">毛毛雨</string>
+    <string name="cond_dense_drizzle">濃毛毛雨</string>
+    <string name="cond_freezing_drizzle">凍毛雨</string>
+    <string name="cond_heavy_rain">大雨</string>
+    <string name="cond_freezing_rain">凍雨</string>
+    <string name="cond_heavy_snow">大雪</string>
+    <string name="cond_light_showers">零星陣雨</string>
+    <string name="cond_showers">陣雨</string>
+    <string name="cond_violent_showers">強陣雨</string>
+    <string name="cond_light_snow_showers">零星陣雪</string>
+    <string name="cond_snow_showers">陣雪</string>
+    <string name="cond_thunder_hail">雷雨伴有冰雹</string>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Ανοίξτε την εφαρμογή Pogoda</string>
+    <string name="widget_clock">Pogoda με ρολόι</string>
+    <string name="cond_sunny">Ηλιοφάνεια</string>
+    <string name="cond_clear">Αίθριος</string>
+    <string name="cond_mostly_sunny">Κυρίως ηλιοφάνεια</string>
+    <string name="cond_mostly_clear">Κυρίως αίθριος</string>
+    <string name="cond_partly_cloudy">Μερικές νεφώσεις</string>
+    <string name="cond_cloudy">Νεφώσεις</string>
+    <string name="cond_fog">Ομίχλη</string>
+    <string name="cond_rime">Παγωμένη ομίχλη</string>
+    <string name="cond_light_drizzle">Ασθενές ψιχάλισμα</string>
+    <string name="cond_drizzle">Ψιλόβροχο</string>
+    <string name="cond_dense_drizzle">Πυκνό ψιχάλισμα</string>
+    <string name="cond_freezing_drizzle">Παγωμένο ψιλόβροχο</string>
+    <string name="cond_light_rain">Ασθενής βροχή</string>
+    <string name="cond_rain">Βροχόπτωση</string>
+    <string name="cond_heavy_rain">Ισχυρές βροχοπτώσεις</string>
+    <string name="cond_freezing_rain">Παγωμένη βροχή</string>
+    <string name="cond_light_snow">Ασθενής χιονόπτωση</string>
+    <string name="cond_snow">Χιονόπτωση</string>
+    <string name="cond_heavy_snow">Ισχυρές χιονοπτώσεις</string>
+    <string name="cond_snow_grains">Χιονόκοκκοι</string>
+    <string name="cond_light_showers">Σποραδικές βροχοπτώσεις</string>
+    <string name="cond_showers">Σύντομες βροχοπτώσεις</string>
+    <string name="cond_violent_showers">Ισχυρές μπόρες</string>
+    <string name="cond_light_snow_showers">Σποραδικές χιονοπτώσεις</string>
+    <string name="cond_snow_showers">Σύντομες χιονοπτώσεις</string>
+    <string name="cond_thunder">Καταιγίδες</string>
+    <string name="cond_thunder_hail">Καταιγίδα με χαλάζι</string>
+</resources>

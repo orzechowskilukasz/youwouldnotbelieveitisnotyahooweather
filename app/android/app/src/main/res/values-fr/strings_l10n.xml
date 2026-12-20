@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Ouvrez l\'application Pogoda</string>
+    <string name="widget_clock">Pogoda avec horloge</string>
+    <string name="cond_sunny">Ensoleillé</string>
+    <string name="cond_clear">Dégagé</string>
+    <string name="cond_mostly_sunny">Très ensoleillé</string>
+    <string name="cond_mostly_clear">Très dégagé</string>
+    <string name="cond_partly_cloudy">Partiellement couvert</string>
+    <string name="cond_cloudy">Nuageux</string>
+    <string name="cond_fog">Brouillard</string>
+    <string name="cond_rime">Brouillard givrant</string>
+    <string name="cond_light_drizzle">Bruine légère</string>
+    <string name="cond_drizzle">Bruine</string>
+    <string name="cond_dense_drizzle">Bruine dense</string>
+    <string name="cond_freezing_drizzle">Bruine verglaçante</string>
+    <string name="cond_light_rain">Pluie faible</string>
+    <string name="cond_rain">Pluie</string>
+    <string name="cond_heavy_rain">Fortes pluies</string>
+    <string name="cond_freezing_rain">Pluie verglaçante</string>
+    <string name="cond_light_snow">Neige faible</string>
+    <string name="cond_snow">Neige</string>
+    <string name="cond_heavy_snow">Importantes chutes de neige</string>
+    <string name="cond_snow_grains">Neige en grains</string>
+    <string name="cond_light_showers">Averses intermittentes</string>
+    <string name="cond_showers">Averses</string>
+    <string name="cond_violent_showers">Averses violentes</string>
+    <string name="cond_light_snow_showers">Averses de neige intermittentes</string>
+    <string name="cond_snow_showers">Averses de neige</string>
+    <string name="cond_thunder">Orages violents</string>
+    <string name="cond_thunder_hail">Orage avec grêle</string>
+</resources>

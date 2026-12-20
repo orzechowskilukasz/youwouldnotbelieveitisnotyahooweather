@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Otvorte aplikáciu Pogoda</string>
+    <string name="widget_clock">Pogoda s hodinami</string>
+    <string name="cond_sunny">Slnečno</string>
+    <string name="cond_clear">Jasno</string>
+    <string name="cond_mostly_sunny">Prevažne slnečno</string>
+    <string name="cond_mostly_clear">Prevažne jasno</string>
+    <string name="cond_partly_cloudy">Polooblačno</string>
+    <string name="cond_cloudy">Zamračené</string>
+    <string name="cond_fog">Hmla</string>
+    <string name="cond_rime">Mrznúca hmla</string>
+    <string name="cond_light_drizzle">Slabé mrholenie</string>
+    <string name="cond_drizzle">Mrholenie</string>
+    <string name="cond_dense_drizzle">Silné mrholenie</string>
+    <string name="cond_freezing_drizzle">Mrznúce mrholenie</string>
+    <string name="cond_light_rain">Slabý dážď</string>
+    <string name="cond_rain">Dážď</string>
+    <string name="cond_heavy_rain">Výdatný dážď</string>
+    <string name="cond_freezing_rain">Mrznúci dážď</string>
+    <string name="cond_light_snow">Slabé sneženie</string>
+    <string name="cond_snow">Sneh</string>
+    <string name="cond_heavy_snow">Husté sneženie</string>
+    <string name="cond_snow_grains">Snehové zrná</string>
+    <string name="cond_light_showers">Miestne prehánky</string>
+    <string name="cond_showers">Prehánky</string>
+    <string name="cond_violent_showers">Prudké prehánky</string>
+    <string name="cond_light_snow_showers">Miestne snehové prehánky</string>
+    <string name="cond_snow_showers">Snehové prehánky</string>
+    <string name="cond_thunder">Búrky</string>
+    <string name="cond_thunder_hail">Búrka s krupobitím</string>
+</resources>

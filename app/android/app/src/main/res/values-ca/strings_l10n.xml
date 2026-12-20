@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Obre l\'aplicació Pogoda</string>
+    <string name="widget_clock">Pogoda amb rellotge</string>
+    <string name="cond_sunny">Assolellat</string>
+    <string name="cond_clear">Clar</string>
+    <string name="cond_mostly_sunny">Majoritàriament assolellat</string>
+    <string name="cond_mostly_clear">Majoritàriament clar</string>
+    <string name="cond_partly_cloudy">Parcialment ennuvolat</string>
+    <string name="cond_cloudy">Ennuvolat</string>
+    <string name="cond_fog">Boira</string>
+    <string name="cond_rime">Boira gebradora</string>
+    <string name="cond_light_drizzle">Plugim feble</string>
+    <string name="cond_drizzle">Plugim</string>
+    <string name="cond_dense_drizzle">Plugim intens</string>
+    <string name="cond_freezing_drizzle">Plugim gelant</string>
+    <string name="cond_light_rain">Pluja feble</string>
+    <string name="cond_rain">Pluja</string>
+    <string name="cond_heavy_rain">Pluja intensa</string>
+    <string name="cond_freezing_rain">Pluja gelant</string>
+    <string name="cond_light_snow">Neu feble</string>
+    <string name="cond_snow">Neu</string>
+    <string name="cond_heavy_snow">Neu intensa</string>
+    <string name="cond_snow_grains">Neu granulada</string>
+    <string name="cond_light_showers">Xàfecs dispersos</string>
+    <string name="cond_showers">Xàfecs</string>
+    <string name="cond_violent_showers">Ruixats violents</string>
+    <string name="cond_light_snow_showers">Xàfecs de neu dispersos</string>
+    <string name="cond_snow_showers">Xàfecs de neu</string>
+    <string name="cond_thunder">Tempestes</string>
+    <string name="cond_thunder_hail">Tempesta amb calamarsa</string>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Odprite aplikacijo Pogoda</string>
+    <string name="widget_clock">Pogoda z uro</string>
+    <string name="cond_sunny">Sončno</string>
+    <string name="cond_clear">Jasno</string>
+    <string name="cond_mostly_sunny">Pretežno sončno</string>
+    <string name="cond_mostly_clear">Pretežno jasno</string>
+    <string name="cond_partly_cloudy">Delno oblačno</string>
+    <string name="cond_cloudy">Oblačno</string>
+    <string name="cond_fog">Megla</string>
+    <string name="cond_rime">Ledena megla</string>
+    <string name="cond_light_drizzle">Rahlo rosenje</string>
+    <string name="cond_drizzle">Rosenje</string>
+    <string name="cond_dense_drizzle">Gosto rosenje</string>
+    <string name="cond_freezing_drizzle">Ledeno rosenje</string>
+    <string name="cond_light_rain">Rahel dež</string>
+    <string name="cond_rain">Dež</string>
+    <string name="cond_heavy_rain">Močan dež</string>
+    <string name="cond_freezing_rain">Ledeni dež</string>
+    <string name="cond_light_snow">Rahlo sneženje</string>
+    <string name="cond_snow">Sneg</string>
+    <string name="cond_heavy_snow">Močno sneženje</string>
+    <string name="cond_snow_grains">Zrnat sneg</string>
+    <string name="cond_light_showers">Razpršene plohe</string>
+    <string name="cond_showers">Plohe</string>
+    <string name="cond_violent_showers">Močne plohe</string>
+    <string name="cond_light_snow_showers">Razpršene snežne plohe</string>
+    <string name="cond_snow_showers">Snežne plohe</string>
+    <string name="cond_thunder">Neurja</string>
+    <string name="cond_thunder_hail">Nevihta s točo</string>
+</resources>

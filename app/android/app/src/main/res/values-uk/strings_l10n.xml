@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Відкрийте застосунок Pogoda</string>
+    <string name="widget_clock">Pogoda з годинником</string>
+    <string name="cond_sunny">Сонячно</string>
+    <string name="cond_clear">Ясно</string>
+    <string name="cond_mostly_sunny">Переважно сонячно</string>
+    <string name="cond_mostly_clear">Здебільшого безхмарно</string>
+    <string name="cond_partly_cloudy">Частково хмарно</string>
+    <string name="cond_cloudy">Хмарно</string>
+    <string name="cond_fog">Туман</string>
+    <string name="cond_rime">Паморозь</string>
+    <string name="cond_light_drizzle">Слабка мряка</string>
+    <string name="cond_drizzle">Мряка</string>
+    <string name="cond_dense_drizzle">Густа мряка</string>
+    <string name="cond_freezing_drizzle">Ожеледь</string>
+    <string name="cond_light_rain">Невеликий дощ</string>
+    <string name="cond_rain">Дощ</string>
+    <string name="cond_heavy_rain">Сильний дощ</string>
+    <string name="cond_freezing_rain">Крижаний дощ</string>
+    <string name="cond_light_snow">Невеликий сніг</string>
+    <string name="cond_snow">Сніг</string>
+    <string name="cond_heavy_snow">Сильний снігопад</string>
+    <string name="cond_snow_grains">Снігові зерна</string>
+    <string name="cond_light_showers">Місцями дощі</string>
+    <string name="cond_showers">Зливи</string>
+    <string name="cond_violent_showers">Сильні зливи</string>
+    <string name="cond_light_snow_showers">Місцями снігопади</string>
+    <string name="cond_snow_showers">Снігопади</string>
+    <string name="cond_thunder">Грози</string>
+    <string name="cond_thunder_hail">Гроза з градом</string>
+</resources>

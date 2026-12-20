@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Buka apl Pogoda</string>
+    <string name="widget_clock">Pogoda dengan jam</string>
+    <string name="cond_sunny">Cerah</string>
+    <string name="cond_clear">Langit cerah</string>
+    <string name="cond_mostly_sunny">Kebanyakan cerah</string>
+    <string name="cond_mostly_clear">Kebanyakan langit cerah</string>
+    <string name="cond_partly_cloudy">Sebahagian Mendung</string>
+    <string name="cond_cloudy">Mendung</string>
+    <string name="cond_fog">Kabus</string>
+    <string name="cond_rime">Kabus beku</string>
+    <string name="cond_light_drizzle">Gerimis ringan</string>
+    <string name="cond_drizzle">Gerimis</string>
+    <string name="cond_dense_drizzle">Gerimis lebat</string>
+    <string name="cond_freezing_drizzle">Gerimis Beku</string>
+    <string name="cond_light_rain">Hujan ringan</string>
+    <string name="cond_rain">Hujan</string>
+    <string name="cond_heavy_rain">Hujan Lebat</string>
+    <string name="cond_freezing_rain">Hujan membeku</string>
+    <string name="cond_light_snow">Salji ringan</string>
+    <string name="cond_snow">Salji</string>
+    <string name="cond_heavy_snow">Salji Berat</string>
+    <string name="cond_snow_grains">Butiran salji</string>
+    <string name="cond_light_showers">Hujan bertaburan</string>
+    <string name="cond_showers">Hujan sekejap-sekejap</string>
+    <string name="cond_violent_showers">Hujan lebat mendadak</string>
+    <string name="cond_light_snow_showers">Hujan Salji Berpencar</string>
+    <string name="cond_snow_showers">Hujan salji</string>
+    <string name="cond_thunder">Ribut Petir</string>
+    <string name="cond_thunder_hail">Ribut petir dengan hujan batu</string>
+</resources>

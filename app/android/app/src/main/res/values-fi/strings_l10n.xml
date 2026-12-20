@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Avaa Pogoda-sovellus</string>
+    <string name="widget_clock">Pogoda ja kello</string>
+    <string name="cond_sunny">Aurinkoista</string>
+    <string name="cond_clear">Pilvetöntä</string>
+    <string name="cond_mostly_sunny">Enimmäkseen aurinkoista</string>
+    <string name="cond_mostly_clear">Enimmäkseen selkeää</string>
+    <string name="cond_partly_cloudy">Puolipilvistä</string>
+    <string name="cond_cloudy">Pilvistä</string>
+    <string name="cond_fog">Sumua</string>
+    <string name="cond_rime">Jäätävä sumu</string>
+    <string name="cond_light_drizzle">Heikkoa tihkua</string>
+    <string name="cond_drizzle">Tihkusadetta</string>
+    <string name="cond_dense_drizzle">Tiheää tihkua</string>
+    <string name="cond_freezing_drizzle">Jäätävää tihkua</string>
+    <string name="cond_light_rain">Heikkoa sadetta</string>
+    <string name="cond_rain">Sadetta</string>
+    <string name="cond_heavy_rain">Voimakasta sadetta</string>
+    <string name="cond_freezing_rain">Jäätävää sadetta</string>
+    <string name="cond_light_snow">Heikkoa lumisadetta</string>
+    <string name="cond_snow">Lumisadetta</string>
+    <string name="cond_heavy_snow">Voimakasta lumisadetta</string>
+    <string name="cond_snow_grains">Lumijyväsiä</string>
+    <string name="cond_light_showers">Yksittäisiä sadekuuroja</string>
+    <string name="cond_showers">Sadekuuroja</string>
+    <string name="cond_violent_showers">Rajuja sadekuuroja</string>
+    <string name="cond_light_snow_showers">Yksittäisiä lumikuuroja</string>
+    <string name="cond_snow_showers">Lumikuuroja</string>
+    <string name="cond_thunder">Ukkosmyrskyjä</string>
+    <string name="cond_thunder_hail">Ukkosta ja raekuuroja</string>
+</resources>

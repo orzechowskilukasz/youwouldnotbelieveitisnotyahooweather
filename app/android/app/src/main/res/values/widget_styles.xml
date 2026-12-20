@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="WidgetText">
+        <item name="android:textColor">#FFFFFFFF</item>
+        <item name="android:fontFamily">@font/figtree</item>
+        <item name="android:shadowColor">#BE000000</item>
+        <item name="android:shadowDx">1.5</item>
+        <item name="android:shadowDy">1.5</item>
+        <item name="android:shadowRadius">2</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+    <style name="WidgetText.Temp">
+        <item name="android:fontFamily">sans-serif-thin</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+    <string name="widget_small_label" translatable="false">Pogoda 1×1</string>
+    <string name="widget_4x1_label" translatable="false">Pogoda 4×1</string>
+    <string name="widget_4x2_label" translatable="false">Pogoda 4×2</string>
+</resources>

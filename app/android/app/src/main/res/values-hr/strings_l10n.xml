@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Otvorite aplikaciju Pogoda</string>
+    <string name="widget_clock">Pogoda sa satom</string>
+    <string name="cond_sunny">Sunčano</string>
+    <string name="cond_clear">Vedro</string>
+    <string name="cond_mostly_sunny">Pretežno sunčano</string>
+    <string name="cond_mostly_clear">Pretežno vedro</string>
+    <string name="cond_partly_cloudy">Djelomično oblačno</string>
+    <string name="cond_cloudy">Oblačno</string>
+    <string name="cond_fog">Magla</string>
+    <string name="cond_rime">Ledena magla</string>
+    <string name="cond_light_drizzle">Slaba rosulja</string>
+    <string name="cond_drizzle">Rominjanje</string>
+    <string name="cond_dense_drizzle">Gusta rosulja</string>
+    <string name="cond_freezing_drizzle">Ledeno rominjanje</string>
+    <string name="cond_light_rain">Slaba kiša</string>
+    <string name="cond_rain">Kiša</string>
+    <string name="cond_heavy_rain">Jaka kiša</string>
+    <string name="cond_freezing_rain">Ledena kiša</string>
+    <string name="cond_light_snow">Slab snijeg</string>
+    <string name="cond_snow">Snijeg</string>
+    <string name="cond_heavy_snow">Obilan snijeg</string>
+    <string name="cond_snow_grains">Zrnati snijeg</string>
+    <string name="cond_light_showers">Mjestimični pljuskovi</string>
+    <string name="cond_showers">Pljuskovi</string>
+    <string name="cond_violent_showers">Jaki pljuskovi</string>
+    <string name="cond_light_snow_showers">Mjestimični snježni pljuskovi</string>
+    <string name="cond_snow_showers">Snježni pljuskovi</string>
+    <string name="cond_thunder">Grmljavinske oluje</string>
+    <string name="cond_thunder_hail">Grmljavinsko nevrijeme s tučom</string>
+</resources>

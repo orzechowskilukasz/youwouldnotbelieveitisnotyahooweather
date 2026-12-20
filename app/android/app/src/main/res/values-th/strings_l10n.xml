@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">เปิดแอป Pogoda</string>
+    <string name="widget_clock">Pogoda พร้อมนาฬิกา</string>
+    <string name="cond_sunny">แดดจ้า</string>
+    <string name="cond_clear">แจ่มใส</string>
+    <string name="cond_mostly_sunny">มีแดดจัดเป็นส่วนมาก</string>
+    <string name="cond_mostly_clear">อากาศแจ่มใสเป็นส่วนใหญ่</string>
+    <string name="cond_partly_cloudy">มีเมฆมากเป็นบางส่วน</string>
+    <string name="cond_cloudy">เมฆมาก</string>
+    <string name="cond_fog">หมอก</string>
+    <string name="cond_rime">หมอกเยือกแข็ง</string>
+    <string name="cond_light_drizzle">ฝนปรอยเล็กน้อย</string>
+    <string name="cond_drizzle">ฝนปรอย</string>
+    <string name="cond_dense_drizzle">ฝนปรอยหนาแน่น</string>
+    <string name="cond_freezing_drizzle">ละอองฝนเย็นจัด</string>
+    <string name="cond_light_rain">ฝนเล็กน้อย</string>
+    <string name="cond_rain">ฝนตก</string>
+    <string name="cond_heavy_rain">ฝนตกหนัก</string>
+    <string name="cond_freezing_rain">ฝนเย็นจัด</string>
+    <string name="cond_light_snow">หิมะเล็กน้อย</string>
+    <string name="cond_snow">หิมะ</string>
+    <string name="cond_heavy_snow">หิมะตกหนัก</string>
+    <string name="cond_snow_grains">เกล็ดหิมะ</string>
+    <string name="cond_light_showers">ฝนตกกระจาย</string>
+    <string name="cond_showers">ฝนตกปรอยๆ</string>
+    <string name="cond_violent_showers">ฝนตกหนักเป็นพัก ๆ</string>
+    <string name="cond_light_snow_showers">หิมะตกกระจาย</string>
+    <string name="cond_snow_showers">หิมะตกปรอยๆ</string>
+    <string name="cond_thunder">พายุฝนฟ้าคะนอง</string>
+    <string name="cond_thunder_hail">พายุฝนฟ้าคะนองพร้อมลูกเห็บ</string>
+</resources>

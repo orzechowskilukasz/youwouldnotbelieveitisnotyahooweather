@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Pogoda ऐप खोलें</string>
+    <string name="widget_clock">घड़ी के साथ Pogoda</string>
+    <string name="cond_sunny">धूप</string>
+    <string name="cond_clear">साफ़</string>
+    <string name="cond_mostly_sunny">अधिकांश समय खिली धूप</string>
+    <string name="cond_mostly_clear">अधिकांश समय साफ़</string>
+    <string name="cond_partly_cloudy">आंशिक रूप से बादल</string>
+    <string name="cond_cloudy">बादलों से घिरा हुआ</string>
+    <string name="cond_fog">धुंध</string>
+    <string name="cond_rime">जमा देने वाला कोहरा</string>
+    <string name="cond_light_drizzle">हल्की बूंदाबांदी</string>
+    <string name="cond_drizzle">बूँदाबाँदी</string>
+    <string name="cond_dense_drizzle">घनी बूंदाबांदी</string>
+    <string name="cond_freezing_drizzle">बर्फ़ीली बूँदाबाँदी</string>
+    <string name="cond_light_rain">हल्की बारिश</string>
+    <string name="cond_rain">वर्षा</string>
+    <string name="cond_heavy_rain">भारी बारिश</string>
+    <string name="cond_freezing_rain">बर्फ़ीली बारिश</string>
+    <string name="cond_light_snow">हल्की बर्फबारी</string>
+    <string name="cond_snow">बर्फ़</string>
+    <string name="cond_heavy_snow">भारी बर्फ़बारी</string>
+    <string name="cond_snow_grains">बर्फ के कण</string>
+    <string name="cond_light_showers">छिटपुट बूँदाबाँदी</string>
+    <string name="cond_showers">बारिश</string>
+    <string name="cond_violent_showers">तेज़ बौछारें</string>
+    <string name="cond_light_snow_showers">छिटपुट बर्फ़बारी</string>
+    <string name="cond_snow_showers">हिम वर्षा</string>
+    <string name="cond_thunder">तूफ़ान</string>
+    <string name="cond_thunder_hail">ओलों के साथ आंधी-तूफान</string>
+</resources>

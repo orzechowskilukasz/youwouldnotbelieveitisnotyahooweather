@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Mở ứng dụng Pogoda</string>
+    <string name="widget_clock">Pogoda kèm đồng hồ</string>
+    <string name="cond_sunny">Trời nắng</string>
+    <string name="cond_clear">Trời trong</string>
+    <string name="cond_mostly_sunny">Trời nắng vừa</string>
+    <string name="cond_mostly_clear">Trời quang</string>
+    <string name="cond_partly_cloudy">Có nơi có mây</string>
+    <string name="cond_cloudy">Nhiều mây</string>
+    <string name="cond_fog">Sương mù</string>
+    <string name="cond_rime">Sương mù đóng băng</string>
+    <string name="cond_light_drizzle">Mưa phùn nhẹ</string>
+    <string name="cond_drizzle">Mưa phùn</string>
+    <string name="cond_dense_drizzle">Mưa phùn dày</string>
+    <string name="cond_freezing_drizzle">Mưa phùn rét buốt</string>
+    <string name="cond_light_rain">Mưa nhẹ</string>
+    <string name="cond_rain">Mưa</string>
+    <string name="cond_heavy_rain">Mưa lớn</string>
+    <string name="cond_freezing_rain">Mưa rét buốt</string>
+    <string name="cond_light_snow">Tuyết nhẹ</string>
+    <string name="cond_snow">Có tuyết</string>
+    <string name="cond_heavy_snow">Tuyết dày</string>
+    <string name="cond_snow_grains">Hạt tuyết</string>
+    <string name="cond_light_showers">Mưa rào rải rác</string>
+    <string name="cond_showers">Mưa rào</string>
+    <string name="cond_violent_showers">Mưa rào dữ dội</string>
+    <string name="cond_light_snow_showers">Mưa tuyết rải rác</string>
+    <string name="cond_snow_showers">Mưa tuyết</string>
+    <string name="cond_thunder">Mưa giông</string>
+    <string name="cond_thunder_hail">Dông kèm mưa đá</string>
+</resources>

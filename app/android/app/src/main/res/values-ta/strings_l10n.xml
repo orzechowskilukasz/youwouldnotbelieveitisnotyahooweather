@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Pogoda பயன்பாட்டைத் திறக்கவும்</string>
+    <string name="widget_clock">கடிகாரத்துடன் Pogoda</string>
+    <string name="cond_sunny">தெளிவான வானிலை</string>
+    <string name="cond_clear">தெளிவு</string>
+    <string name="cond_mostly_sunny">மிகத்தெளிவான வானிலை</string>
+    <string name="cond_mostly_clear">பெரும்பாலும் தெளிவு</string>
+    <string name="cond_partly_cloudy">ஓரளவு மேகமூட்டம்</string>
+    <string name="cond_cloudy">மேகமூட்டம்</string>
+    <string name="cond_fog">மூடுபனி</string>
+    <string name="cond_rime">உறைபனி மூடுபனி</string>
+    <string name="cond_light_drizzle">லேசான தூறல்</string>
+    <string name="cond_drizzle">மழைத்தூறல்</string>
+    <string name="cond_dense_drizzle">அடர்த்தியான தூறல்</string>
+    <string name="cond_freezing_drizzle">உறை தூறல்</string>
+    <string name="cond_light_rain">லேசான மழை</string>
+    <string name="cond_rain">மழை</string>
+    <string name="cond_heavy_rain">கன மழை</string>
+    <string name="cond_freezing_rain">உறைபனி மழை</string>
+    <string name="cond_light_snow">லேசான பனிப்பொழிவு</string>
+    <string name="cond_snow">பனி</string>
+    <string name="cond_heavy_snow">கடும் பனி</string>
+    <string name="cond_snow_grains">பனித் துகள்கள்</string>
+    <string name="cond_light_showers">ஆங்காங்கே மழை</string>
+    <string name="cond_showers">மழைத்தூறல்கள்</string>
+    <string name="cond_violent_showers">கனமழை</string>
+    <string name="cond_light_snow_showers">ஆங்காங்கே பனிப்பொழிவு</string>
+    <string name="cond_snow_showers">பனிச் சாரல்கள்</string>
+    <string name="cond_thunder">இடியுடன் கூடிய மழை</string>
+    <string name="cond_thunder_hail">ஆலங்கட்டியுடன் இடியுடன் கூடிய மழை</string>
+</resources>

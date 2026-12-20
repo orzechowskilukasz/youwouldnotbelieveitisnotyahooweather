@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Pogoda ઍપ ખોલો</string>
+    <string name="widget_clock">ઘડિયાળ સાથે Pogoda</string>
+    <string name="cond_sunny">તાપ</string>
+    <string name="cond_clear">ચોખ્ખું</string>
+    <string name="cond_mostly_sunny">મોટાભાગે તાપ</string>
+    <string name="cond_mostly_clear">મોટાભાગે ચોખ્ખું</string>
+    <string name="cond_partly_cloudy">અંશતઃ વાદળછાયું</string>
+    <string name="cond_cloudy">વાદળછાયું</string>
+    <string name="cond_fog">ધૂમ્મસ</string>
+    <string name="cond_rime">થીજતું ધુમ્મસ</string>
+    <string name="cond_light_drizzle">હળવી ઝરમર</string>
+    <string name="cond_drizzle">હળવો વરસાદ</string>
+    <string name="cond_dense_drizzle">ગાઢ ઝરમર</string>
+    <string name="cond_freezing_drizzle">ફ્રીઝીંગ ડ્રીઝલ</string>
+    <string name="cond_light_rain">હળવો વરસાદ</string>
+    <string name="cond_rain">વરસાદ</string>
+    <string name="cond_heavy_rain">ભારે વરસાદ</string>
+    <string name="cond_freezing_rain">ફ્રીઝીંગ રેઈન</string>
+    <string name="cond_light_snow">હળવી હિમવર્ષા</string>
+    <string name="cond_snow">હિમવર્ષા</string>
+    <string name="cond_heavy_snow">ભારે હિમવર્ષા</string>
+    <string name="cond_snow_grains">હિમકણ</string>
+    <string name="cond_light_showers">છૂટોછવાયો વરસાદ</string>
+    <string name="cond_showers">સામાન્ય વરસાદ</string>
+    <string name="cond_violent_showers">ભારે ઝાપટાં</string>
+    <string name="cond_light_snow_showers">છૂટીછવાઈ હિમવર્ષા</string>
+    <string name="cond_snow_showers">બરફ વર્ષા</string>
+    <string name="cond_thunder">તોફાનો</string>
+    <string name="cond_thunder_hail">કરા સાથે વાવાઝોડું</string>
+</resources>

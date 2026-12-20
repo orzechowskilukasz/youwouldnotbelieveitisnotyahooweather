@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Otwórz aplikację Pogoda</string>
+    <string name="widget_clock">Pogoda z zegarem</string>
+    <string name="cond_sunny">Słonecznie</string>
+    <string name="cond_clear">Bezchmurnie</string>
+    <string name="cond_mostly_sunny">Przeważnie słonecznie</string>
+    <string name="cond_mostly_clear">Przeważnie bezchmurnie</string>
+    <string name="cond_partly_cloudy">Częściowe zachmurzenie</string>
+    <string name="cond_cloudy">Pochmurno</string>
+    <string name="cond_fog">Mgła</string>
+    <string name="cond_rime">Szadź</string>
+    <string name="cond_light_drizzle">Lekka mżawka</string>
+    <string name="cond_drizzle">Mżawka</string>
+    <string name="cond_dense_drizzle">Gęsta mżawka</string>
+    <string name="cond_freezing_drizzle">Marznąca mżawka</string>
+    <string name="cond_light_rain">Lekki deszcz</string>
+    <string name="cond_rain">Deszcz</string>
+    <string name="cond_heavy_rain">Ulewny deszcz</string>
+    <string name="cond_freezing_rain">Marznący deszcz</string>
+    <string name="cond_light_snow">Lekki śnieg</string>
+    <string name="cond_snow">Śnieg</string>
+    <string name="cond_heavy_snow">Intensywne opady śniegu</string>
+    <string name="cond_snow_grains">Ziarnisty śnieg</string>
+    <string name="cond_light_showers">Przelotne opady deszczu</string>
+    <string name="cond_showers">Przelotne opady</string>
+    <string name="cond_violent_showers">Gwałtowne ulewy</string>
+    <string name="cond_light_snow_showers">Przelotny deszcz ze śniegiem</string>
+    <string name="cond_snow_showers">Przelotne opady śniegu</string>
+    <string name="cond_thunder">Burza</string>
+    <string name="cond_thunder_hail">Burza z gradem</string>
+</resources>

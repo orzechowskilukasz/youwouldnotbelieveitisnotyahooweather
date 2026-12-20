@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Abra o app Pogoda</string>
+    <string name="widget_clock">Pogoda com relógio</string>
+    <string name="cond_sunny">Ensolarado</string>
+    <string name="cond_clear">Limpo</string>
+    <string name="cond_mostly_sunny">Predominantemente ensolarado</string>
+    <string name="cond_mostly_clear">Predominantemente limpo</string>
+    <string name="cond_partly_cloudy">Parcialmente nublado</string>
+    <string name="cond_cloudy">Nublado</string>
+    <string name="cond_fog">Névoa</string>
+    <string name="cond_rime">Nevoeiro gelado</string>
+    <string name="cond_light_drizzle">Garoa fraca</string>
+    <string name="cond_drizzle">Chuvisco</string>
+    <string name="cond_dense_drizzle">Garoa intensa</string>
+    <string name="cond_freezing_drizzle">Chuvisco congelante</string>
+    <string name="cond_light_rain">Chuva fraca</string>
+    <string name="cond_rain">Chuva</string>
+    <string name="cond_heavy_rain">Chuva torrencial</string>
+    <string name="cond_freezing_rain">Chuva congelante</string>
+    <string name="cond_light_snow">Neve fraca</string>
+    <string name="cond_snow">Neve</string>
+    <string name="cond_heavy_snow">Tempestade de neve</string>
+    <string name="cond_snow_grains">Grãos de neve</string>
+    <string name="cond_light_showers">Pancadas esparsas de chuva</string>
+    <string name="cond_showers">Pancadas de chuva</string>
+    <string name="cond_violent_showers">Pancadas fortes</string>
+    <string name="cond_light_snow_showers">Pancadas esparsas de chuva com neve</string>
+    <string name="cond_snow_showers">Pancadas de chuva com neve</string>
+    <string name="cond_thunder">Tempestades</string>
+    <string name="cond_thunder_hail">Trovoada com granizo</string>
+</resources>

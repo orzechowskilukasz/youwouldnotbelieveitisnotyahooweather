@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Apri l\'app Pogoda</string>
+    <string name="widget_clock">Pogoda con orologio</string>
+    <string name="cond_sunny">Sole</string>
+    <string name="cond_clear">Sereno</string>
+    <string name="cond_mostly_sunny">Prevalentemente soleggiato</string>
+    <string name="cond_mostly_clear">Prevalentemente sereno</string>
+    <string name="cond_partly_cloudy">Parzialmente nuvoloso</string>
+    <string name="cond_cloudy">Nuvoloso</string>
+    <string name="cond_fog">Nebbia</string>
+    <string name="cond_rime">Nebbia gelata</string>
+    <string name="cond_light_drizzle">Pioviggine debole</string>
+    <string name="cond_drizzle">Pioviggine</string>
+    <string name="cond_dense_drizzle">Pioviggine fitta</string>
+    <string name="cond_freezing_drizzle">Pioviggine congelantesi</string>
+    <string name="cond_light_rain">Pioggia debole</string>
+    <string name="cond_rain">Pioggia</string>
+    <string name="cond_heavy_rain">Forti piogge</string>
+    <string name="cond_freezing_rain">Pioggia congelantesi</string>
+    <string name="cond_light_snow">Neve debole</string>
+    <string name="cond_snow">Neve</string>
+    <string name="cond_heavy_snow">Forti nevicate</string>
+    <string name="cond_snow_grains">Neve granulosa</string>
+    <string name="cond_light_showers">Rovesci isolati</string>
+    <string name="cond_showers">Rovesci</string>
+    <string name="cond_violent_showers">Rovesci violenti</string>
+    <string name="cond_light_snow_showers">Brevi nevicate sparse</string>
+    <string name="cond_snow_showers">Brevi nevicate</string>
+    <string name="cond_thunder">Temporali</string>
+    <string name="cond_thunder_hail">Temporale con grandine</string>
+</resources>

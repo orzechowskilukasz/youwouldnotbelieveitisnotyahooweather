@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Pogoda অ্যাপটি খুলুন</string>
+    <string name="widget_clock">ঘড়ি সহ Pogoda</string>
+    <string name="cond_sunny">রৌদ্রোজ্জ্বল</string>
+    <string name="cond_clear">নির্মেঘ</string>
+    <string name="cond_mostly_sunny">অধিকাংশ রৌদ্রোজ্জ্বল</string>
+    <string name="cond_mostly_clear">অধিকাংশ নির্মেঘ</string>
+    <string name="cond_partly_cloudy">আংশিক মেঘলা</string>
+    <string name="cond_cloudy">মেঘলা</string>
+    <string name="cond_fog">কুয়াশা</string>
+    <string name="cond_rime">জমাট কুয়াশা</string>
+    <string name="cond_light_drizzle">হালকা গুঁড়ি গুঁড়ি বৃষ্টি</string>
+    <string name="cond_drizzle">গুঁড়ি বৃষ্টি</string>
+    <string name="cond_dense_drizzle">ঘন গুঁড়ি গুঁড়ি বৃষ্টি</string>
+    <string name="cond_freezing_drizzle">অত্যন্ত ঠান্ডা গুঁড়ি বৃষ্টি</string>
+    <string name="cond_light_rain">হালকা বৃষ্টি</string>
+    <string name="cond_rain">বৃষ্টি</string>
+    <string name="cond_heavy_rain">প্রচন্ড বৃষ্টি</string>
+    <string name="cond_freezing_rain">অত্যন্ত ঠান্ডা বৃষ্টি</string>
+    <string name="cond_light_snow">হালকা তুষারপাত</string>
+    <string name="cond_snow">বরফ</string>
+    <string name="cond_heavy_snow">প্রবল তুষারপাত</string>
+    <string name="cond_snow_grains">তুষারকণা</string>
+    <string name="cond_light_showers">ইতস্তত বৃষ্টি</string>
+    <string name="cond_showers">বৃষ্টি</string>
+    <string name="cond_violent_showers">প্রবল ঝড়বৃষ্টি</string>
+    <string name="cond_light_snow_showers">ইতস্তত তুষার বৃষ্টি</string>
+    <string name="cond_snow_showers">তুষার পাত</string>
+    <string name="cond_thunder">বজ্রবিদ্যুত সহ ঝড়বৃষ্টি</string>
+    <string name="cond_thunder_hail">শিলাবৃষ্টিসহ বজ্রঝড়</string>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">请打开 Pogoda 应用</string>
+    <string name="widget_clock">Pogoda 时钟</string>
+    <string name="cond_sunny">晴朗</string>
+    <string name="cond_clear">晴朗</string>
+    <string name="cond_mostly_sunny">晴间多云</string>
+    <string name="cond_mostly_clear">大部晴朗</string>
+    <string name="cond_partly_cloudy">局部多云</string>
+    <string name="cond_cloudy">多云</string>
+    <string name="cond_fog">雾</string>
+    <string name="cond_rime">冻雾</string>
+    <string name="cond_light_drizzle">小毛毛雨</string>
+    <string name="cond_drizzle">毛雨</string>
+    <string name="cond_dense_drizzle">浓毛毛雨</string>
+    <string name="cond_freezing_drizzle">冻毛雨</string>
+    <string name="cond_light_rain">小雨</string>
+    <string name="cond_rain">雨</string>
+    <string name="cond_heavy_rain">暴雨</string>
+    <string name="cond_freezing_rain">冻雨</string>
+    <string name="cond_light_snow">小雪</string>
+    <string name="cond_snow">雪</string>
+    <string name="cond_heavy_snow">暴雪</string>
+    <string name="cond_snow_grains">米雪</string>
+    <string name="cond_light_showers">零星阵雨</string>
+    <string name="cond_showers">阵雨</string>
+    <string name="cond_violent_showers">强阵雨</string>
+    <string name="cond_light_snow_showers">零星阵雪</string>
+    <string name="cond_snow_showers">阵雪</string>
+    <string name="cond_thunder">雷雨</string>
+    <string name="cond_thunder_hail">雷暴伴有冰雹</string>
+</resources>

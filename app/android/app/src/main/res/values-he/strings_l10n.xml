@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">פתחו את האפליקציה Pogoda</string>
+    <string name="widget_clock">Pogoda עם שעון</string>
+    <string name="cond_sunny">שטוף-שמש</string>
+    <string name="cond_clear">בהיר</string>
+    <string name="cond_mostly_sunny">לרוב שטוף שמש</string>
+    <string name="cond_mostly_clear">לרוב בהיר</string>
+    <string name="cond_partly_cloudy">מעונן חלקית</string>
+    <string name="cond_cloudy">מעונן</string>
+    <string name="cond_fog">ערפל</string>
+    <string name="cond_rime">ערפל קופא</string>
+    <string name="cond_light_drizzle">טפטוף קל</string>
+    <string name="cond_drizzle">טפטוף</string>
+    <string name="cond_dense_drizzle">טפטוף כבד</string>
+    <string name="cond_freezing_drizzle">גשם קל קפוא</string>
+    <string name="cond_light_rain">גשם קל</string>
+    <string name="cond_rain">גשם</string>
+    <string name="cond_heavy_rain">גשם כבד</string>
+    <string name="cond_freezing_rain">גשם קפוא</string>
+    <string name="cond_light_snow">שלג קל</string>
+    <string name="cond_snow">שלג</string>
+    <string name="cond_heavy_snow">שלג כבד</string>
+    <string name="cond_snow_grains">גרגירי שלג</string>
+    <string name="cond_light_showers">ממטרים פזורים</string>
+    <string name="cond_showers">ממטרים</string>
+    <string name="cond_violent_showers">ממטרים עזים</string>
+    <string name="cond_light_snow_showers">ממטרי שלג פזורים</string>
+    <string name="cond_snow_showers">ממטרי שלג</string>
+    <string name="cond_thunder">סופות רעמים</string>
+    <string name="cond_thunder_hail">סופת רעמים עם ברד</string>
+</resources>

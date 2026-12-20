@@ -1,0 +1,333 @@
+{
+  "@@locale": "pl",
+  "widgetSettings": "Ustawienia widżetu",
+  "currentLocation": "Bieżąca lokalizacja",
+  "addCity": "Dodaj miasto",
+  "editLocations": "Edytuj lokalizacje",
+  "myLocations": "Moje lokalizacje",
+  "settings": "Ustawienia",
+  "noLocations": "Brak lokalizacji",
+  "on": "Wł.",
+  "off": "Wył.",
+  "deleteLocation": "Usuń {name}",
+  "@deleteLocation": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "searchHint": "Podaj miasto/kod pocztowy",
+  "noConnection": "Brak połączenia",
+  "close": "Zamknij",
+  "done": "Gotowe",
+  "retry": "Spróbuj ponownie",
+  "menu": "Menu",
+  "tools": "Narzędzia",
+  "lowAccuracy": "Mała dokładność lokalizacji",
+  "locationServicesOff": "Serwery lokalizacji są wyłączone",
+  "locationRationale": "Aplikacja Pogoda wymaga dostępu do danych lokalizacji Twojego urządzenia w celu podania lokalnej prognozy",
+  "enableLocation": "Włącz lokalizację",
+  "allow": "Zezwól",
+  "removeCurrentLocation": "Usuń bieżącą lokalizację",
+  "temperatureLabel": "Temperatura {temp}",
+  "@temperatureLabel": {
+    "placeholders": {
+      "temp": {
+        "type": "Object"
+      }
+    }
+  },
+  "highLowLabel": "Maksymalnie {high}, minimalnie {low}",
+  "@highLowLabel": {
+    "placeholders": {
+      "high": {
+        "type": "Object"
+      },
+      "low": {
+        "type": "Object"
+      }
+    }
+  },
+  "windChill": "Chłodny wiatr {temp}",
+  "@windChill": {
+    "placeholders": {
+      "temp": {
+        "type": "Object"
+      }
+    }
+  },
+  "photoCredit": "© autor: {author}, źródło: ",
+  "@photoCredit": {
+    "placeholders": {
+      "author": {
+        "type": "Object"
+      }
+    }
+  },
+  "poweredByOpenMeteo": "Obsługiwane przez Open-Meteo",
+  "forecast": "Prognoza",
+  "forecastHeading": "Nagłówek prognozy",
+  "fiveDays": "5 dni",
+  "tenDays": "10 dni",
+  "dailyLabel": "{day}, {condition}, maksymalnie {high}, minimalnie {low}",
+  "@dailyLabel": {
+    "placeholders": {
+      "day": {
+        "type": "Object"
+      },
+      "condition": {
+        "type": "Object"
+      },
+      "high": {
+        "type": "Object"
+      },
+      "low": {
+        "type": "Object"
+      }
+    }
+  },
+  "dailyLabelPop": "{day}, {condition}, maksymalnie {high}, minimalnie {low}, opady {pop}%",
+  "@dailyLabelPop": {
+    "placeholders": {
+      "day": {
+        "type": "Object"
+      },
+      "condition": {
+        "type": "Object"
+      },
+      "high": {
+        "type": "Object"
+      },
+      "low": {
+        "type": "Object"
+      },
+      "pop": {
+        "type": "Object"
+      }
+    }
+  },
+  "details": "Szczegóły",
+  "feelsLike": "Odczuwalna",
+  "humidity": "Wilgotność",
+  "visibility": "Widoczność",
+  "uvIndex": "Indeks UV",
+  "airQuality": "Jakość powietrza",
+  "uvLow": "Niski",
+  "uvModerate": "Umiarkowany",
+  "uvHigh": "Wysoki",
+  "uvVeryHigh": "Bardzo wysoki",
+  "uvExtreme": "Ekstremalny",
+  "aqiGood": "Dobra",
+  "aqiFair": "Dość dobra",
+  "aqiModerate": "Umiarkowana",
+  "aqiPoor": "Słaba",
+  "aqiVeryPoor": "Bardzo słaba",
+  "aqiExtremelyPoor": "Skrajnie słaba",
+  "todayForecast": "Dziś w ciągu dnia - {text}",
+  "@todayForecast": {
+    "placeholders": {
+      "text": {
+        "type": "Object"
+      }
+    }
+  },
+  "tonightForecast": "Dziś w nocy - {text}",
+  "@tonightForecast": {
+    "placeholders": {
+      "text": {
+        "type": "Object"
+      }
+    }
+  },
+  "summaryHigh": "temperatura maksymalna {temp}",
+  "@summaryHigh": {
+    "placeholders": {
+      "temp": {
+        "type": "Object"
+      }
+    }
+  },
+  "summaryLow": "Temperatura minimalna {temp}",
+  "@summaryLow": {
+    "placeholders": {
+      "temp": {
+        "type": "Object"
+      }
+    }
+  },
+  "summaryWindLight": "Słaby, zmienny wiatr.",
+  "summaryWindFrom": "Wiatr z kierunku {dir}, {low}–{high} {unit}.",
+  "@summaryWindFrom": {
+    "placeholders": {
+      "dir": {
+        "type": "Object"
+      },
+      "low": {
+        "type": "Object"
+      },
+      "high": {
+        "type": "Object"
+      },
+      "unit": {
+        "type": "Object"
+      }
+    }
+  },
+  "summaryWind": "Wiatr {low}–{high} {unit}.",
+  "@summaryWind": {
+    "placeholders": {
+      "low": {
+        "type": "Object"
+      },
+      "high": {
+        "type": "Object"
+      },
+      "unit": {
+        "type": "Object"
+      }
+    }
+  },
+  "summaryPop": "Prawdopodobieństwo opadów {pop}%.",
+  "@summaryPop": {
+    "placeholders": {
+      "pop": {
+        "type": "Object"
+      }
+    }
+  },
+  "precipitation": "Opad",
+  "morning": "Rano",
+  "afternoon": "Po południu",
+  "evening": "Pod wieczór",
+  "night": "Nocą",
+  "precipNext2h": "Opady w ciągu 2 godzin: ",
+  "windPressure": "Wiatr i ciśnienie",
+  "wind": "Wiatr",
+  "pressure": "Ciśnienie",
+  "windLabel": "Wiatr {speed} {unit} {dir}.",
+  "@windLabel": {
+    "placeholders": {
+      "speed": {
+        "type": "Object"
+      },
+      "unit": {
+        "type": "Object"
+      },
+      "dir": {
+        "type": "Object"
+      }
+    }
+  },
+  "pressureLabel": "Ciśnienie {value} {unit}",
+  "@pressureLabel": {
+    "placeholders": {
+      "value": {
+        "type": "Object"
+      },
+      "unit": {
+        "type": "Object"
+      }
+    }
+  },
+  "sunMoon": "Słońce i Księżyc",
+  "sunLabel": "Wschód słońca {rise}, zachód {set}",
+  "@sunLabel": {
+    "placeholders": {
+      "rise": {
+        "type": "Object"
+      },
+      "set": {
+        "type": "Object"
+      }
+    }
+  },
+  "moonPhase0": "Nów",
+  "moonPhase1": "Przybywający sierp",
+  "moonPhase2": "Pierwsza kwadra",
+  "moonPhase3": "Przybywający garb",
+  "moonPhase4": "Pełnia",
+  "moonPhase5": "Ubywający garb",
+  "moonPhase6": "Ostatnia kwadra",
+  "moonPhase7": "Ubywający sierp",
+  "map": "Mapa",
+  "mapHeading": "Nagłówek mapy",
+  "radar": "Radar",
+  "satellite": "Satelita",
+  "openFullMap": "Otwórz mapę na pełnym ekranie",
+  "radarScale": "Skala opadów od 1 do 12 milimetrów na godzinę",
+  "alertsTitle": "Ostrzeżenia – {place}",
+  "@alertsTitle": {
+    "placeholders": {
+      "place": {
+        "type": "Object"
+      }
+    }
+  },
+  "alertSource": "Źródło: {source}",
+  "@alertSource": {
+    "placeholders": {
+      "source": {
+        "type": "Object"
+      }
+    }
+  },
+  "loadError": "Nie można pobrać pogody.\nSprawdź połączenie z internetem.",
+  "openPhotoPage": "Otwórz stronę zdjęcia",
+  "openOpenMeteo": "Otwórz stronę Open-Meteo",
+  "tempUnit": "Jednostka temp.",
+  "cellularLimits": "Limity dla sieci komórkowych",
+  "version": "Wersja",
+  "dataWifiOnly": "Tylko Wifi — bez łączności komórkowej",
+  "dataPerDay": "{mb} MB na dzień",
+  "@dataPerDay": {
+    "placeholders": {
+      "mb": {
+        "type": "Object"
+      }
+    }
+  },
+  "dataUnlimited": "Nielimitowany pakiet danych komórkowych",
+  "cellularLimitsInfo": "Ogranicza pobieranie zdjęć tła przez sieć komórkową.",
+  "credits": "Dane pogodowe: Open-Meteo.com (CC BY 4.0). Ostrzeżenia: MeteoAlarm / NWS. Mapy: © OpenStreetMap, radar: RainViewer, chmury: EUMETSAT. Zdjęcia: Flickr, Openverse, Wikimedia Commons — prawa należą do autorów.",
+  "showPhoto": "Pokaż zdjęcie",
+  "showBackground": "Pokaż tło",
+  "showHighLow": "Pokaż temperaturę min./maks.",
+  "location": "Lokalizacja",
+  "openAppAddPlace": "Otwórz aplikację i dodaj miejsce.",
+  "createWidget": "Utwórz widżet",
+  "noWidgets": "Brak widżetów na ekranie głównym. Przytrzymaj puste miejsce na ekranie głównym, wybierz „Widżety” i dodaj widżet Pogoda.",
+  "widgetClock": "Pogoda z zegarem",
+  "widgetEmpty": "Otwórz aplikację Pogoda",
+  "condSunny": "Słonecznie",
+  "condClear": "Bezchmurnie",
+  "condMostlySunny": "Przeważnie słonecznie",
+  "condMostlyClear": "Przeważnie bezchmurnie",
+  "condPartlyCloudy": "Częściowe zachmurzenie",
+  "condCloudy": "Pochmurno",
+  "condFog": "Mgła",
+  "condRime": "Szadź",
+  "condLightDrizzle": "Lekka mżawka",
+  "condDrizzle": "Mżawka",
+  "condDenseDrizzle": "Gęsta mżawka",
+  "condFreezingDrizzle": "Marznąca mżawka",
+  "condLightRain": "Lekki deszcz",
+  "condRain": "Deszcz",
+  "condHeavyRain": "Ulewny deszcz",
+  "condFreezingRain": "Marznący deszcz",
+  "condLightSnow": "Lekki śnieg",
+  "condSnow": "Śnieg",
+  "condHeavySnow": "Intensywne opady śniegu",
+  "condSnowGrains": "Ziarnisty śnieg",
+  "condLightShowers": "Przelotne opady deszczu",
+  "condShowers": "Przelotne opady",
+  "condViolentShowers": "Gwałtowne ulewy",
+  "condLightSnowShowers": "Przelotny deszcz ze śniegiem",
+  "condSnowShowers": "Przelotne opady śniegu",
+  "condThunder": "Burza",
+  "condThunderHail": "Burza z gradem",
+  "sumSunny": "Przewaga słońca",
+  "sumMostlySunny": "Przeważnie słonecznie",
+  "sumMostlyClear": "Przeważnie bez zachmurzenia",
+  "sumPartlyCloudy": "Zmienne zachmurzenie"
+}

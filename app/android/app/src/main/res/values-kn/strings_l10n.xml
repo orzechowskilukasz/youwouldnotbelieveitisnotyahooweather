@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Pogoda ಆ್ಯಪ್ ತೆರೆಯಿರಿ</string>
+    <string name="widget_clock">ಗಡಿಯಾರದೊಂದಿಗೆ Pogoda</string>
+    <string name="cond_sunny">ಬಿಸಿಲು</string>
+    <string name="cond_clear">ಸ್ಪಷ್ಟ</string>
+    <string name="cond_mostly_sunny">ಬಹುಪಾಲು ಬಿಸಿಲು</string>
+    <string name="cond_mostly_clear">ಬಹುಪಾಲು ಸ್ಪಷ್ಟ</string>
+    <string name="cond_partly_cloudy">ಭಾಗಶಃ ಮೋಡ ಕವಿದ</string>
+    <string name="cond_cloudy">ಮೋಡತುಂಬಿದ</string>
+    <string name="cond_fog">ಮಂಜು</string>
+    <string name="cond_rime">ಹೆಪ್ಪುಗಟ್ಟುವ ಮಂಜು</string>
+    <string name="cond_light_drizzle">ಲಘು ತುಂತುರು</string>
+    <string name="cond_drizzle">ತುಂತುರು ಮಳೆ</string>
+    <string name="cond_dense_drizzle">ದಟ್ಟ ತುಂತುರು</string>
+    <string name="cond_freezing_drizzle">ಮರಗಟ್ಟಿಸುವ ತುಂತುರು ಮಳೆ</string>
+    <string name="cond_light_rain">ಲಘು ಮಳೆ</string>
+    <string name="cond_rain">ಮಳೆ</string>
+    <string name="cond_heavy_rain">ಭಾರಿ ಮಳೆ</string>
+    <string name="cond_freezing_rain">ಮರಗಟ್ಟಿಸುವ ಮಳೆ</string>
+    <string name="cond_light_snow">ಲಘು ಹಿಮ</string>
+    <string name="cond_snow">ಹಿಮ</string>
+    <string name="cond_heavy_snow">ಭಾರೀ ಹಿಮ</string>
+    <string name="cond_snow_grains">ಹಿಮ ಕಣಗಳು</string>
+    <string name="cond_light_showers">ಅಲ್ಲಲ್ಲಿ ಮಳೆ</string>
+    <string name="cond_showers">ಸುರಿಮಳೆ</string>
+    <string name="cond_violent_showers">ಭಾರಿ ಮಳೆ</string>
+    <string name="cond_light_snow_showers">ಅಲ್ಲಲ್ಲಿ ಹಿಮಪಾತ</string>
+    <string name="cond_snow_showers">ತುಂತುರು ಹಿಮ ಮಳೆ</string>
+    <string name="cond_thunder">ಗುಡುಗು ಸಿಡಿಲುಗಳು</string>
+    <string name="cond_thunder_hail">ಆಲಿಕಲ್ಲು ಸಹಿತ ಗುಡುಗು ಸಹಿತ ಮಳೆ</string>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="widget_empty">Nyissa meg a Pogoda alkalmazást</string>
+    <string name="widget_clock">Pogoda órával</string>
+    <string name="cond_sunny">Napos</string>
+    <string name="cond_clear">Derűs</string>
+    <string name="cond_mostly_sunny">Túlnyomórészt napos</string>
+    <string name="cond_mostly_clear">Túlnyomórészt derült</string>
+    <string name="cond_partly_cloudy">Részben borús</string>
+    <string name="cond_cloudy">Borús</string>
+    <string name="cond_fog">Köd</string>
+    <string name="cond_rime">Zúzmarás köd</string>
+    <string name="cond_light_drizzle">Gyenge szitálás</string>
+    <string name="cond_drizzle">Szitálás</string>
+    <string name="cond_dense_drizzle">Erős szitálás</string>
+    <string name="cond_freezing_drizzle">Ónos szitálás</string>
+    <string name="cond_light_rain">Gyenge eső</string>
+    <string name="cond_rain">Eső</string>
+    <string name="cond_heavy_rain">Zuhogó eső</string>
+    <string name="cond_freezing_rain">Ónos eső</string>
+    <string name="cond_light_snow">Gyenge havazás</string>
+    <string name="cond_snow">Hóesés</string>
+    <string name="cond_heavy_snow">Erős havazás</string>
+    <string name="cond_snow_grains">Hódara</string>
+    <string name="cond_light_showers">Szórványos záporok</string>
+    <string name="cond_showers">Záporok</string>
+    <string name="cond_violent_showers">Heves záporok</string>
+    <string name="cond_light_snow_showers">Szórványos hóesés</string>
+    <string name="cond_snow_showers">Hózáporok</string>
+    <string name="cond_thunder">Zivatarok</string>
+    <string name="cond_thunder_hail">Zivatar jégesővel</string>
+</resources>

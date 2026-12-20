@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated; do not edit. -->
+<resources>
+    <string name="cond_clear">Effacer</string>
+    <string name="cond_mostly_sunny">Plutôt ensoleillé</string>
+    <string name="cond_mostly_clear">Plutôt dégagé</string>
+    <string name="cond_partly_cloudy">Partiellement nuageux</string>
+    <string name="cond_heavy_rain">Pluie abondante</string>
+    <string name="cond_heavy_snow">Neige abondante</string>
+    <string name="cond_light_showers">Averses dispersées</string>
+    <string name="cond_light_snow_showers">Averses de neige dispersées</string>
+    <string name="cond_thunder">Orages</string>
+</resources>
