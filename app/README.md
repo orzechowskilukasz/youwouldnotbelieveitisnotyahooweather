@@ -8,6 +8,16 @@ same 54 languages as the original.
 Not affiliated with, endorsed by or connected to Yahoo. "Yahoo" is a trademark of
 its owner and is used here only to describe what this app looks like.
 
+## Download
+Ready-made builds are on the [Releases page](https://github.com/orzechowskilukasz/youwouldnotbelieveitisnotyahooweather/releases/latest).
+
+- **Android** — download `Pogoda-…-android-universal.apk` on your phone, open it and
+  allow "Install unknown apps" when asked. Works on all phones and emulators (arm64, armv7, x86_64).
+- **iPhone** — `Pogoda-…-ios-unsigned.ipa` is not signed (there is no App Store version),
+  so iOS will not install it directly. Sideload it with a tool that signs it using your
+  own free Apple ID, such as [AltStore](https://altstore.io) or
+  [Sideloadly](https://sideloadly.io). With a free Apple ID the app has to be re-signed every 7 days.
+
 ## Features
 - One page per place, swiped horizontally: current location plus saved cities.
 - Full-screen background photo matched to the place, weather, season and time of day
